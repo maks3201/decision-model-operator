@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/maks3201/decision-model-operator/compare/v0.7.1...v0.7.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependencies and bump opentelemetry to v1.47.0 ([#241](https://github.com/maks3201/decision-model-operator/issues/241)) ([9e0fcf0](https://github.com/maks3201/decision-model-operator/commit/9e0fcf00247c2a5176984fb0779f3eb56e60f08c))
+
 ## [0.7.1](https://github.com/maks3201/decision-model-operator/compare/v0.7.0...v0.7.1) (2026-11-13)
 
 
